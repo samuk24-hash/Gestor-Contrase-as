@@ -25,8 +25,10 @@ def clear():
 
 
 def header():
-    print(Fore.CYAN + Style.BRIGHT + 
-
+    print(Fore.CYAN + Style.BRIGHT + """
+╔══════════════════════════════════════════╗
+║       🔐  GESTOR DE CONTRASEÑAS          ║
+╚══════════════════════════════════════════╝""")
 def success(msg):
     print(Fore.GREEN + f"\n  ✔  {msg}")
 
