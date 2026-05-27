@@ -1,13 +1,3 @@
-"""
-╔═══════════════════════════════════════╗
-║       🔐 Gestor de Contraseñas        ║
-║         by [Tu Nombre]                ║
-╚═══════════════════════════════════════╝
-
-Herramienta de línea de comandos para generar
-y gestionar contraseñas de forma segura.
-"""
-
 import os
 import json
 import string
@@ -35,11 +25,7 @@ def clear():
 
 
 def header():
-    print(Fore.CYAN + Style.BRIGHT + """
-╔══════════════════════════════════════════╗
-║       🔐  GESTOR DE CONTRASEÑAS          ║
-╚══════════════════════════════════════════╝""")
-
+    print(Fore.CYAN + Style.BRIGHT + 
 
 def success(msg):
     print(Fore.GREEN + f"\n  ✔  {msg}")
@@ -77,13 +63,12 @@ def setup_master_password():
     """Primera ejecución: configura la contraseña maestra."""
     clear()
     header()
-    print(Fore.YELLOW + "\n  Primera vez aquí. Configura tu contraseña maestra.\n")
+    print(Fore.YELLOW + "\n  ¿Primera vez aquí?. Configura tu contraseña maestra.\n")
     print(Fore.WHITE + "  Esta contraseña protege todo tu vault. ¡No la olvides!")
     divider()
 
     while True:
-        pw = prompt("Nueva contraseña maestra (oculta)") 
-        # Nota: usamos input normal para simplicidad; en producción usar getpass
+        pw = prompt("Nueva contraseña maestra (oculta)")
         if len(pw) < 6:
             error("Debe tener al menos 6 caracteres.")
             continue
@@ -329,11 +314,11 @@ def main_menu(master: str):
         header()
         divider()
         print(Fore.WHITE + """
-  [1]  🎲  Generar contraseña
+  [1]  🎲  Generar una contraseña nueva
   [2]  📋  Ver contraseñas guardadas
-  [3]  🔍  Buscar contraseña
-  [4]  ➕  Agregar manualmente
-  [5]  🗑️   Eliminar contraseña
+  [3]  🔍  Buscar una contraseña
+  [4]  ➕  Agregar contraseña manualmente
+  [5]  🗑️   Eliminar una contraseña
   [0]  🚪  Salir
 """)
         divider()
@@ -369,7 +354,7 @@ def main():
             master = login()
             if master:
                 break
-            attempts += 1
+            attempts += 1 
             if attempts < 3:
                 info(f"Intento {attempts}/3. Inténtalo de nuevo.")
                 input(Fore.CYAN + "  Presiona Enter...")
