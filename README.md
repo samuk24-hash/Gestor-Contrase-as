@@ -93,8 +93,14 @@ password-manager-cli/
 ---
 
 ## 📸 Capturas de pantalla
+<img width="1475" height="750" alt="image" src="https://github.com/user-attachments/assets/52e36062-8f12-46d9-a115-fd3426882ff7" />
 
-> *Agrega aquí capturas de tu terminal corriendo el programa.*
+<img width="1466" height="747" alt="image" src="https://github.com/user-attachments/assets/589165c5-a5d0-4914-a4a7-ebb295430847" />
+
+<img width="1473" height="737" alt="image" src="https://github.com/user-attachments/assets/764c8408-594b-4fe8-9bf6-2aafcd655120" />
+
+
+
 
 ---
 
@@ -107,4 +113,4 @@ Este proyecto está bajo la licencia MIT. Puedes usarlo, modificarlo y distribui
 ## 👤 Autor
 
 **Samuel**  
-[GitHub](https://github.com/tu-usuario) · [LinkedIn](https://linkedin.com/in/tu-usuario)
+[GitHub](https://github.com/samuk-hash) · [LinkedIn](www.linkedin.com/in/samumg-lopez-1a7716214)
