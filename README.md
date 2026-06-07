@@ -35,18 +35,21 @@ Gestor de contraseñas de línea de comandos desarrollado en Python. Genera cont
 
 ## 🚀 Instalación
 
-**1. Clona el repositorio:**
+### 1. Clona el repositorio
+
 ```bash
-git clone https://github.com/tu-usuario/password-manager-cli.git
-cd password-manager-cli
+git clone https://github.com/samuk24-hash/Gestor-Contrase-as.git
+cd Gestor-Contrase-as
 ```
 
-**2. Instala las dependencias:**
+### 2. Instala las dependencias
+
 ```bash
 pip install colorama cryptography
 ```
 
-**3. Ejecuta el programa:**
+### 3. Ejecuta el programa
+
 ```bash
 python password_manager.py
 ```
@@ -113,4 +116,4 @@ Este proyecto está bajo la licencia MIT. Puedes usarlo, modificarlo y distribui
 ## 👤 Autor
 
 **Samuel**  
-[GitHub](https://github.com/samuk-hash) · [LinkedIn](www.linkedin.com/in/samumg-lopez-1a7716214)
+[GitHub](https://github.com/samuk24-hash) · [LinkedIn](www.linkedin.com/in/samumg-lopez-1a7716214)
